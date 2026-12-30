@@ -1,0 +1,37 @@
+# macOS and local editors
+.DS_Store
+._*
+.idea/
+.vscode/
+xcuserdata/
+*.xcuserstate
+*.xcodeproj/project.xcworkspace/
+.swiftpm/
+
+# Build products
+/build/
+.build/
+DerivedData/
+*.app/
+*.dSYM/
+*.zip
+*.pkg
+*.dmg
+
+# Local configuration, backups and logs
+.env
+.env.*
+*.log
+*.sample
+Original.plist
+Index.plist
+before.plist
+local.GoldenGateAerials.plist
+*.mobileprovision
+*.p12
+*.key
+
+# System aerials and previews
+*.mov
+*.mp4
+*.heic
